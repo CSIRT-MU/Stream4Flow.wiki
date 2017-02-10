@@ -5,4 +5,4 @@ This page describes the deployment of Stream4Flow using Ansible on your own clus
    Use tool ssh-keyscan 
   `ssh-keyscan <list of cluster machines> >> .ssh/known_hosts`
 
-2. TBD
+2. Go to ansible folder and create inventory file
